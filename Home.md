@@ -20,7 +20,7 @@ Child processes started by the tests are included.
 <!-- coverage:start -->
 | Tool | Coverage |
 | --- | ---: |
-| [pdf2md](pdf2md) | 58 % |
+| [pdf2md](pdf2md) | 73 % |
 <!-- coverage:end -->
 
 ## Layout
